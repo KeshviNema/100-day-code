@@ -1,0 +1,19 @@
+// Q81.Count characters in a string without using built-in functions.
+
+#include <stdio.h>
+
+int main()
+{
+    char str[100];
+    int i = 0;
+
+    printf("Enter a string: ");
+    scanf(" %99[^\n]", str);
+
+    while (str[i] != '\0')
+        i++;
+
+    printf("Number of characters = %d", i);
+
+    return 0;
+}
